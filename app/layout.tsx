@@ -1,12 +1,9 @@
 import "./globals.css"
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
-import type React from "react" // Import React
-
-const inter = Inter({ subsets: ["latin"] })
+import type React from "react"
 
 export const metadata: Metadata = {
-  title: "A Valentine's Day Scavenger Hunt",
+  title: "Our Valentine's Journey",
   icons: {
     icon: [
       {url: "/favicon.ico"},
@@ -17,11 +14,9 @@ export const metadata: Metadata = {
     ],
     shortcut: "/favicon.ico",
     apple: "/favicon.ico",
-
-
   },
-  description: "A special journey through our memories",
-    generator: 'valentines day scavenger hunt'
+  description: "A collection of our memories and adventures together",
+  generator: 'valentines day adventure'
 }
 
 export default function RootLayout({
@@ -34,11 +29,7 @@ export default function RootLayout({
       <head>
       <link rel="icon" href="/images/valentines/rat-chef.jpg" type="image/jpeg" />
       </head>
-      <body className={inter.className}>{children}</body>
+      <body className="font-sans">{children}</body>
     </html>
   )
 }
-
-
-
-import './globals.css'
